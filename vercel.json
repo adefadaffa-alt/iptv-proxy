@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/seg/(.*)", "destination": "/api/proxy?_seg=$1" }]
+}

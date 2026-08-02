@@ -1,0 +1,8 @@
+{
+  "name": "iptv-proxy",
+  "version": "1.0.0",
+  "description": "IPTV US Proxy untuk bypass geo-block",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
